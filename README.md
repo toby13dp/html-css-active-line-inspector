@@ -1,55 +1,54 @@
-# Extension Template
+# HTML CSS Active Line Inspector
 
-Quick start and create a new extension by using this template. Follow the below 4 steps:
+HTML CSS Active Line Inspector laat je in één oogopslag zien welke CSS-regels van toepassing zijn op het HTML-element waar je cursor staat.  
+De extensie toont een lijst met matchende selectors in een zijpaneel, inclusief de bronbestanden en exacte regelnummers. Met zoek- en filtermogelijkheden kun je snel de juiste regel vinden en direct naar de CSS-definitie springen.
 
-Refer this [link](https://docs.phcode.dev/api/creating-extensions) for detailed extension docs after following the below steps:
+## Functionaliteit
 
-## step 1
+- Detecteert automatisch het HTML-element op de actieve cursorregel.
+- Vindt alle CSS-selectors die op dit element van toepassing zijn.
+- Toont de resultaten in een paneel met:
+  - Selectornaam
+  - Bestandspad
+  - Regelnummer(s)
+- Ondersteunt zoeken en filteren in de lijst met gevonden regels.
+- Laat je snel naar de corresponderende CSS-definitie springen.
 
-Login with github: https://github.com/login
+## Gebruik
 
-## step 2
+1. Open een HTML-bestand in Phoenix Code.
+2. Plaats de cursor op de HTML-regel die je wilt inspecteren.
+3. Open het **HTML CSS Active Line Inspector**-paneel:
+   - via het menu **View** (of **Image**/custom menu, afhankelijk van je setup), of
+   - via de bijbehorende sneltoets (zie hieronder, indien ingesteld).
+4. De extensie scant de projectbestanden en toont alle matchende CSS-regels.
+5. Klik op een regel in de lijst om naar de CSS-definitie te springen.
 
-Create a new repository using this template.
-![New extension from template](https://user-images.githubusercontent.com/5336369/223931565-2708e516-a422-4e7b-9d89-9ac48c919c3d.gif)
+## Sneltoetsen
 
-## step 3
+Als je (in Phoenix/Brackets) een sneltoets aan het commando van de extensie koppelt, kun je het paneel sneller openen.  
+Stel een keybinding in via de standaard keybindings-configuratie van Phoenix/Brackets.
 
-* Clone your GitHub Repository created from `step 2`. See [this link](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) to learn how to clone a repository from GitHub.
-* Edit `package.json` file in template, make sure to update the following fields accordingly:
+## Installatie
 
-| Field       | Description                                                            |
-|-------------|------------------------------------------------------------------------|
-| `title`     | Replace "Name of the extension" with the actual title of your extension. |
-| `name`      | Change `github-<owner>-<repo>` to your specific package name, formatted as `github-yourusername-reponame`. |
-| `description` | Update to a brief, relevant description of what your extension does.  |
-| `version`   | Start with "0.0.1" or update to reflect your current version following semantic versioning. |
-| `license`   | Confirm "MIT" is suitable or specify another license if necessary.     |
-| `author`    | Replace with your name and a link to your GitHub profile or another URL. |
-| `homepage`  | Set to the URL of your project’s homepage or GitHub repository.        |
-| `engines`   | Ensure compatibility with the required Brackets version, e.g., ">=3.0.0". |
-| `categories`| Update "demo" with relevant categories that fit your extension.         |
-| `keywords`  | Update or append additional keywords that describe your extension.    |
-| `files`     | Ensure this includes all necessary files and folders for your extension. |
+### Via Phoenix Extension Store
 
-## step 4
+1. Open Phoenix Code.
+2. Ga naar de **Extension Manager**.
+3. Zoek naar **“HTML CSS Active Line Inspector”**.
+4. Klik op **Install**.
 
-* Go to https://create.phcode.dev .This is a special development centric website of phcode.dev which shows non minified js/css files in the browser developer tools.
-* Open the cloned folder and select `Debug > Load Project As Extension`
+### Handmatige installatie (ontwikkelmodus)
 
-![image](https://user-images.githubusercontent.com/5336369/224746152-0416a862-891a-4fe1-b9dd-09add25a6cc0.png)
+1. Clone of download deze repository.
+2. Open [https://create.phcode.dev](https://create.phcode.dev).
+3. Kies **File > Open Folder** en selecteer de map van deze extensie.
+4. Gebruik **Debug > Load Project As Extension** om de extensie lokaal te laden.
 
+## Compatibiliteit
 
-* You can now make code changes to your extension and select `Debug> Reload With Extensions` to test the new code changes.
-* When you are done developing the extension/theme, select `Debug> Unload Project As Extension` to unload the extension.
+Deze extensie is gebaseerd op het Brackets-extensie-systeem en werkt in Phoenix Code, dat compatibel is met legacy Brackets-extensies.
 
-![image](https://user-images.githubusercontent.com/5336369/224747590-556dff1d-5b29-41c3-88a0-3ce72ab643d0.png)
+## Licentie
 
-# Detailed Documentation
-
-Please go to [https://docs.phcode.dev/api/creating-extensions](https://docs.phcode.dev/api/creating-extensions) for more documentation/community support links.
-
-# Publishing your extension to the repository
-
-Once you have built your extension/theme, you can publish the extension to phcode.dev extension repository in a single step directly from this repository.
-Please see publish section in this link for more details: [Publishing extension and themes](https://docs.phcode.dev/api/publishing-extensions)
+MIT

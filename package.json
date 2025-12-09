@@ -1,20 +1,17 @@
 {
-    "title": "Name of the extension",
-    "name": "github-<owner>-<repo>",
-    "description": "A sample extension.",
-    "version": "0.0.1",
-    "license": "MIT",
-    "author": "your name (https://github.com/<your github id>)",
-    "homepage": "<project web page url or this github repo url if no website available>",
-    "engines": {
-        "brackets": ">=2.0.0"
-    },
-    "categories": "demo",
-    "keywords": [
-        "phcode", "extension", "demo"
-    ],
-    "files": [
-        "main.js"
-    ]
+  "name": "html-css-active-line-inspector",
+  "title": "HTML CSS Active Line Inspector",
+  "description": "Laat direct zien welke CSS-regels van toepassing zijn op het HTML-element op de actieve cursorregel.",
+  "version": "0.0.1",
+  "author": "Toby De Prins",
+  "homepage": "https://github.com/toby13dp/html-css-active-line-inspector",
+  "license": "MIT",
+  "engines": {
+    "brackets": ">=1.0.0"
+  },
+  "categories": ["visualization"],
+  "keywords": ["phoenix", "brackets", "css", "inspector", "html"],
+  "files": [
+    "main.js"
+  ]
 }
-
